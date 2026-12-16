@@ -1,0 +1,5 @@
+adding extra column in database:
+    pip install alembic
+    alembic init alembic
+    alembic revision -m "phone number column adding for our users table"
+    alembic upgrade baccfc8eb84b
